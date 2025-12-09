@@ -10,7 +10,9 @@ public class ArrayListDemo {
 		al.add(13);
 		al.add(14);
 		
-		System.out.println(al);
+		for(Integer num :al){
+			System.out.println(num);
+		}
 	}
 
 }
